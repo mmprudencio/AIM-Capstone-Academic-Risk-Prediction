@@ -1,0 +1,11 @@
+Feature,Concern,Safeguard,Status
+G3,Final academic outcome,Excluded from both models,VERIFIED
+low_performance,Target variable,Excluded from both models,VERIFIED
+G1 and G2,Availability of earlier grades,Model B only; prediction after G2,CONDITIONAL
+grade_change,Derived from earlier grades,Model B only,VERIFIED
+absences,Possible cumulative school-year information,Verify timing before prospective use,LIMITATION
+failures,Academic history,Confirm historical availability,CONDITIONAL
+Behavioral and support variables,Timing of information collection,Verify availability at prediction time,LIMITATION
+sex and age,Potential subgroup performance differences,Conduct fairness assessment,PENDING
+Parental education and occupation,Potential socioeconomic bias,Avoid discriminatory interpretation,GOVERNANCE REQUIRED
+school and address,Context-specific generalizability,External validation before deployment,LIMITATION

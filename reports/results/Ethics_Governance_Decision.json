@@ -1,0 +1,21 @@
+{
+  "project": "Predicting Academic Difficulties in Adolescents Using Explainable Machine Learning",
+  "assessment_date": "2026-12-16",
+  "assessment_type": "Preliminary qualitative ERI-aligned research self-assessment",
+  "formal_eri_score": null,
+  "formal_eri_rating": null,
+  "independent_eri_review_completed": false,
+  "academic_research": "Within current research scope",
+  "future_clinical_research": "Conditional on appropriate review and validation",
+  "clinical_deployment_recommended": false,
+  "clinical_validation_established": false,
+  "psdbp_endorsement_claimed": false,
+  "model_a_threshold": 0.45,
+  "model_b_threshold": 0.5,
+  "human_clinical_accountability": true,
+  "intended_use": "Research only",
+  "new_model_fits": 0,
+  "new_holdout_predictions": 0,
+  "configuration_changes": 0,
+  "threshold_changes": 0
+}

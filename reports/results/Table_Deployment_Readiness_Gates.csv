@@ -1,0 +1,13 @@
+Gate ID,Readiness requirement,Current status,Evidence or next action
+G01,Technical model evaluation,Completed within study scope,Holdout evaluation and confidence intervals
+G02,Model explainability,Completed within study scope,Coefficients and SHAP analyses
+G03,Exploratory fairness assessment,Completed within study scope,Subgroup analysis with limitations
+G04,Target and predictor timing verification,Further verification required,Confirm outcome definition and feature timing
+G05,External population validation,Not established,Representative Filipino dataset
+G06,Clinical calibration,Not established,Validate score interpretation
+G07,Independent ethics review,Not established,Obtain applicable review or approval
+G08,Privacy and cybersecurity readiness,Not established,Verify implemented safeguards
+G09,Prospective clinical utility,Not established,Evaluate clinical and workflow outcomes
+G10,Operational human oversight,Proposed; not operationally validated,"Test escalation, override and accountability"
+G11,Independent ERI review,Not established,Confirm definitive rubric and complete independent review
+G12,Clinical deployment approval,Not established,All applicable readiness gates must be satisfied

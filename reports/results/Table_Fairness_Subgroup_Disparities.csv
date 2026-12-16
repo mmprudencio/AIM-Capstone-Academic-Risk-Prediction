@@ -1,0 +1,51 @@
+Scenario,Attribute,Metric,Higher subgroup,Lower subgroup,Absolute gap,Gap (percentage points),Interpretation
+Model A,Sex,Recall,Female,Male,0.20000000000000007,20.000000000000007,Exploratory; not a fairness verdict
+Model A,Sex,False Positive Rate,Male,Female,0.08571428571428572,8.571428571428571,Exploratory; not a fairness verdict
+Model A,Sex,False Negative Rate,Male,Female,0.2,20.0,Exploratory; not a fairness verdict
+Model A,Sex,Flag Rate,Male,Female,0.07250000000000001,7.250000000000001,Exploratory; not a fairness verdict
+Model A,Sex,ROC-AUC,Female,Male,0.1646428571428571,,Exploratory; not a fairness verdict
+Model A,Age,Recall,Below 18,18 and above,0.125,12.5,Exploratory; not a fairness verdict
+Model A,Age,False Positive Rate,18 and above,Below 18,0.006410256410256415,0.6410256410256415,Exploratory; not a fairness verdict
+Model A,Age,False Negative Rate,18 and above,Below 18,0.125,12.5,Exploratory; not a fairness verdict
+Model A,Age,Flag Rate,18 and above,Below 18,0.013888888888888895,1.3888888888888895,Exploratory; not a fairness verdict
+Model A,Age,ROC-AUC,18 and above,Below 18,0.06283386752136755,,Exploratory; not a fairness verdict
+Model A,Residence,Recall,Urban,Rural,0.06060606060606066,6.060606060606066,Exploratory; not a fairness verdict
+Model A,Residence,False Positive Rate,Rural,Urban,0.21899224806201553,21.899224806201552,Exploratory; not a fairness verdict
+Model A,Residence,False Negative Rate,Rural,Urban,0.06060606060606061,6.0606060606060606,Exploratory; not a fairness verdict
+Model A,Residence,Flag Rate,Rural,Urban,0.2271165260855983,22.71165260855983,Exploratory; not a fairness verdict
+Model A,Residence,ROC-AUC,Urban,Rural,0.22252564403727193,,Exploratory; not a fairness verdict
+Model A,Parental education,Recall,Average code 0-2,Average code above 2,0.5238095238095237,52.38095238095237,Exploratory; not a fairness verdict
+Model A,Parental education,False Positive Rate,Average code 0-2,Average code above 2,0.2909632571996028,29.09632571996028,Exploratory; not a fairness verdict
+Model A,Parental education,False Negative Rate,Average code above 2,Average code 0-2,0.5238095238095237,52.38095238095237,Exploratory; not a fairness verdict
+Model A,Parental education,Flag Rate,Average code 0-2,Average code above 2,0.3655531864487088,36.55531864487088,Exploratory; not a fairness verdict
+Model A,Parental education,ROC-AUC,Average code 0-2,Average code above 2,0.04055736826342582,,Exploratory; not a fairness verdict
+Model A,School,Recall,GP,MS,0.02197802197802201,2.197802197802201,Exploratory; not a fairness verdict
+Model A,School,False Positive Rate,MS,GP,0.47186147186147187,47.18614718614719,Exploratory; not a fairness verdict
+Model A,School,False Negative Rate,MS,GP,0.02197802197802201,2.197802197802201,Exploratory; not a fairness verdict
+Model A,School,Flag Rate,MS,GP,0.4539337474120083,45.39337474120083,Exploratory; not a fairness verdict
+Model A,School,ROC-AUC,GP,MS,0.21958993387564818,,Exploratory; not a fairness verdict
+Model B,Sex,Recall,Female,Male,0.09999999999999998,9.999999999999998,Exploratory; not a fairness verdict
+Model B,Sex,False Positive Rate,Male,Female,0.10357142857142856,10.357142857142856,Exploratory; not a fairness verdict
+Model B,Sex,False Negative Rate,Male,Female,0.1,10.0,Exploratory; not a fairness verdict
+Model B,Sex,Flag Rate,Male,Female,0.125,12.5,Exploratory; not a fairness verdict
+Model B,Sex,ROC-AUC,Female,Male,0.02285714285714291,,Exploratory; not a fairness verdict
+Model B,Age,Recall,18 and above,Below 18,0.04166666666666663,4.1666666666666625,Exploratory; not a fairness verdict
+Model B,Age,False Positive Rate,18 and above,Below 18,0.02243589743589744,2.243589743589744,Exploratory; not a fairness verdict
+Model B,Age,False Negative Rate,Below 18,18 and above,0.04166666666666666,4.166666666666666,Exploratory; not a fairness verdict
+Model B,Age,Flag Rate,18 and above,Below 18,0.07500000000000001,7.500000000000001,Exploratory; not a fairness verdict
+Model B,Age,ROC-AUC,Below 18,18 and above,0.019764957264957306,,Exploratory; not a fairness verdict
+Model B,Residence,Recall,Rural,Urban,0.2727272727272727,27.27272727272727,Exploratory; not a fairness verdict
+Model B,Residence,False Positive Rate,Urban,Rural,0.03294573643410853,3.2945736434108532,Exploratory; not a fairness verdict
+Model B,Residence,False Negative Rate,Urban,Rural,0.2727272727272727,27.27272727272727,Exploratory; not a fairness verdict
+Model B,Residence,Flag Rate,Rural,Urban,0.14776632302405496,14.776632302405496,Exploratory; not a fairness verdict
+Model B,Residence,ROC-AUC,Rural,Urban,0.07636441938767513,,Exploratory; not a fairness verdict
+Model B,Parental education,Recall,Average code 0-2,Average code above 2,0.261904761904762,26.190476190476197,Exploratory; not a fairness verdict
+Model B,Parental education,False Positive Rate,Average code 0-2,Average code above 2,0.044356173452499176,4.435617345249917,Exploratory; not a fairness verdict
+Model B,Parental education,False Negative Rate,Average code above 2,Average code 0-2,0.26190476190476186,26.190476190476186,Exploratory; not a fairness verdict
+Model B,Parental education,Flag Rate,Average code 0-2,Average code above 2,0.1556503198294243,15.565031982942429,Exploratory; not a fairness verdict
+Model B,Parental education,ROC-AUC,Average code above 2,Average code 0-2,0.0228637631815386,,Exploratory; not a fairness verdict
+Model B,School,Recall,MS,GP,0.20879120879120883,20.879120879120883,Exploratory; not a fairness verdict
+Model B,School,False Positive Rate,MS,GP,0.19047619047619047,19.047619047619047,Exploratory; not a fairness verdict
+Model B,School,False Negative Rate,GP,MS,0.20879120879120877,20.879120879120876,Exploratory; not a fairness verdict
+Model B,School,Flag Rate,MS,GP,0.327639751552795,32.7639751552795,Exploratory; not a fairness verdict
+Model B,School,ROC-AUC,GP,MS,0.06307977736549164,,Exploratory; not a fairness verdict

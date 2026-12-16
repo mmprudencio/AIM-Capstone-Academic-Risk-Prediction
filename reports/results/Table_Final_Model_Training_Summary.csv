@@ -1,0 +1,3 @@
+Scenario,Algorithm,Training Records,Number of Predictors,Locked Threshold,Training Time Seconds,Model File,File Size KB,Fitting Status,Reload Verification,Holdout Evaluations
+Model A,Logistic Regression,519,30,0.45,0.10524735600029089,Final_Model_A_Logistic_Regression.joblib,3.03125,PASSED,PASSED,0
+Model B,XGBoost,519,37,0.5,0.2647238230001676,Final_Model_B_XGBoost.joblib,44.3212890625,PASSED,PASSED,0

@@ -1,0 +1,6 @@
+Domain,Research evidence,Remaining concern,Preliminary concern level,Required action
+Clinical Validity,"Independent holdout evaluation, confidence intervals and clinical interpretation completed",No external or prospective clinical validation,High,Validate intended outcome and evaluate representative Filipino students
+Dataset Quality,"Data preprocessing, feature selection, train-holdout separation and subgroup assessment documented","Portuguese dataset, limited positive outcomes and uncertain local applicability",Moderate,"Verify dataset provenance, predictor timing and local representativeness"
+Expert Oversight,Human-led clinical interpretation and oversight requirements documented,Operational oversight and independent clinical review not yet established,Moderate,"Define accountability, reviewer roles and override procedures"
+Transparency,"Logistic Regression coefficients, global SHAP, individual SHAP and statistical uncertainty documented",Explanation usability and parent comprehension not evaluated,Lower,Validate explanation quality and communicate model limitations
+Patient Safety,"False positives, false negatives, subgroup disparities and potential harms documented","Clinical safety, calibration and workflow safeguards not validated",High,Complete safety evaluation and prospective supervised research
