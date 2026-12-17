@@ -82,3 +82,14 @@ ChatGPT assisted with methodological learning, planning, Python/Colab code draft
 
 ## Intended use
 Educational ML research and reproducibility demonstration only. No autonomous diagnosis, clinical prioritization, parent-facing risk labeling, exclusion from services or assessment, or clinical deployment. A future clinical study would require an approved local target and protocol, representative data, calibration and prospective evaluation, and human accountability.
+
+
+## Research Version History and Data Clarification
+
+The December 11, 2026 notebook is retained as a historical record of preliminary exploratory analysis and model development.
+
+The December 16, 2026 finalized research artifacts supersede all preliminary model results. The final report, locked model configurations, preserved holdout results, and explainability analyses constitute the authoritative research outputs.
+
+The preliminary notebook contains sample records from the publicly available UCI Student Performance dataset. These are not clinical or patient records. No complete raw dataset or private clinical dataset is distributed with this repository.
+
+The finalized models remain research-only and have not been clinically validated.
