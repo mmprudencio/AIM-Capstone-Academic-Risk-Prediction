@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# AIM Capstone Research Safeguards
+
+.DS_Store
+.env.*
+*.pem
+*.key
+
+# Raw datasets
+data/*.csv
+data/*.zip
+
+# Independent experimental runs
+runs/
+
+# Private research backups
+*Recovery*.zip
+*Backup*.zip
+*Research_Environment*.joblib
